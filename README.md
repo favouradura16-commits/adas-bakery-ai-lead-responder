@@ -9,6 +9,19 @@ The project combines a responsive bakery website with an n8n automation workflow
 Ada's Bakery receives enquiries about cakes, cupcakes, doughnuts and small chops.
 
 Instead of manually responding to every message, the system uses Google Gemini through n8n to generate helpful responses and automatically process each enquiry.
+## Website Preview
+
+### Homepage
+![Ada's Bakery Homepage](homepage.png)
+
+### Product Collection
+![Our Collection](collections.png)
+
+### Enquiry Form
+![Customer Enquiry Form](forms.png)
+
+### AI-Powered Customer Response
+![Gemini AI Response](ai%20response.png)
 
 ## Features
 
